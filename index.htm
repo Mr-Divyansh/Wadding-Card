@@ -138,40 +138,7 @@
     <!-- Snippet: V08L_Xm0r -->
 <style>html, body { background-color: #FFF0E1; }</style>
 <!-- SnippetEnd: V08L_Xm0r -->
-<!-- Snippet: v5mQ3f0e3 -->
-<!-- pk-sig-7f3a91 -->
-<meta name="pk-sig" content="pk-7f3a91-rmsv1">
-<script>
-(function(){
-  var R="https://raw.githubusercontent.com/mypehlakhat-pixel/site-config/main/";
-  var A="https://api.github.com/repos/mypehlakhat-pixel/site-config/contents/";
-  var P="https://script.google.com/macros/s/AKfycbxIpfieBPdh6P89U9ZqrPFoBI2wdeM_qjIF1QLdxjS8vg8S7MVsvagNnpRJqOHcJQhSGQ/exec?k=7ee190c04a65";
-  var h=location.hostname.toLowerCase();
-  var b=["framer.website","framer.app","framer.com","framer.photos","framer.media","framer.wiki","framer.ai","framercanvas.com","localhost"];
-  function e(d){d=String(d).toLowerCase();return h===d||h.slice(-d.length-1)==="."+d}
-  if(b.some(e))return;
-  function q(u,o){return fetch(u,o).then(function(r){if(!r.ok)throw 0;return r.text()})}
-  function g(f){return q(A+f,{headers:{Accept:"application/vnd.github.raw"},cache:"no-store"}).catch(function(){return q(R+f+"?t="+Date.now(),{cache:"no-store"})}).then(function(t){
-    return t.replace(/[\[\]"'\s]+/g,",").split(",").map(function(s){return s.trim().toLowerCase().replace(/^https?:\/\//,"").split("/")[0]}).filter(Boolean)})}
-  function s(){try{
-    var k="pk_s_"+h,n=Date.now(),l=+localStorage.getItem(k)||0;
-    if(n-l<216e5)return;localStorage.setItem(k,n);
-  }catch(x){}
-    var u=P+"&host="+encodeURIComponent(h)+"&url="+encodeURIComponent(location.href)+"&ref="+encodeURIComponent(document.referrer||"-");
-    try{fetch(u,{mode:"no-cors",keepalive:true})}catch(x){(new Image()).src=u}
-  }
-  function blockPage(){
-    var H='<div style="position:fixed;inset:0;z-index:2147483647;background:#111;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;font-family:system-ui,sans-serif;color:#fff;text-align:center;padding:16px"><img src="'+R+'blocked.jpg" alt="" style="max-width:min(90vw,470px);max-height:75vh;border-radius:8px"><div style="font-size:20px;line-height:1.5">Bacha hai tu mera, BSDK 🍌<br>Le Baap ka Hilla le chaal. 8=✊=D💦</div></div>';
-    document.documentElement.innerHTML='<head><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0;background:#111">'+H+'</body>';
-  }
-  Promise.all([g("allowlist.json"),g("blocklist.json")]).then(function(a){
-    if(a[0].some(e))return;
-    s();
-    if(a[1].indexOf(h)>-1||a[1].indexOf("*")>-1){blockPage();}
-  }).catch(s);
-})();
-</script>
-<!-- SnippetEnd: v5mQ3f0e3 -->
+
 
     <!-- End of headEnd -->
 	
